@@ -76,3 +76,4 @@ if (savedLocation) {
 
 $("mobileMenu").addEventListener("click",()=>document.querySelector(".desktop-nav").classList.toggle("mobile-visible"));
 renderProducts();renderCart();
+
