@@ -56,6 +56,7 @@ $("claimOffer").addEventListener("click",()=>{openCart();$("couponInput").value=
 $("scrollToFood").addEventListener("click",()=>$("popular").scrollIntoView({behavior:"smooth"}));
 // $("locationBtn").addEventListener("click",()=>toast("Delivery location: Hyderabad, India"));
 // Change delivery location
+
 $("deliveryLocation").addEventListener("change", function() {
 
     const selectedCity = this.value;
